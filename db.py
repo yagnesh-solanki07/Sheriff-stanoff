@@ -5,7 +5,7 @@ import json
 conn = psycopg2.connect(
     dbname="slot_sim",
     user="postgres",
-    password="xxxx",
+    password="xxxx", #add your password of postgres user    
     host="localhost",
     port="5432"
 )
